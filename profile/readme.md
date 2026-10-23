@@ -21,7 +21,6 @@ The Fairview Molecular Diagnostic Lab (MDL) collaborates with bioinformatics ana
 - Pharmacogenomics gene panel:
 	- [`clia_pgx`](https://github.com/umn-msi-mdl/clia_pgx) Star allele calling for 31 genes
 
-
 ## Other 
 
 - [`clia_transfer`](https://github.com/umn-msi-mdl/clia_transfer) Automated transfers between MSI and MDL
@@ -30,3 +29,5 @@ The Fairview Molecular Diagnostic Lab (MDL) collaborates with bioinformatics ana
 - [`validations`](https://github.com/umn-msi-mdl/validations) Concordance and validation projects
 - [`mdlvalr`](https://github.com/umn-msi-mdl/mdlvalr) R package used for validations
 
+## Set up
+- [`setup`](https://github.com/umn-msi-mdl/setup) Set up your terminal for clia modules
