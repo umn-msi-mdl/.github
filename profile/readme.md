@@ -16,8 +16,9 @@ The Fairview Molecular Diagnostic Lab (MDL) collaborates with bioinformatics ana
 	- [`clia_wgs`](https://github.com/umn-msi-mdl/clia_wgs) WGS: SNVs, indels, SV, and reflex gene panels
 	- [`clia_wgs_aws`](https://github.com/umn-msi-mdl/clia_wgs_aws) WGS: SNVs, indels, SV, and reflex gene panels
 	- [`clia_wgs_ont`](https://github.com/umn-msi-mdl/clia_wgs_ont) Nanopore long read WGS: SNVs, indels, SV, and reflex gene panels
-- Somatic disease gene panel:
-	- [`clia_oncology`](https://github.com/umn-msi-mdl/clia_oncology) SNVs, indels, CNV, MSI, and TMB
+- Somatic disease:
+	- [`clia_oncology`](https://github.com/umn-msi-mdl/clia_oncology) gene panel for SNVs, indels, CNV, MSI, and TMB
+    - [`clia_genefusion`](https://github.com/umn-msi-mdl/clia_genefusion) RNAseq for gene fusions
 - Pharmacogenomics gene panel:
 	- [`clia_pgx`](https://github.com/umn-msi-mdl/clia_pgx) Star allele calling for 31 genes
 
